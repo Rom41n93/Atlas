@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 <div data-bind="html: tabs.search.template"></div>
 <div data-bind="html: tabs.import.template"></div>
 
@@ -17,4 +18,13 @@
     context: tabs.import.viewModel
   }
   ]"></tabs>
+=======
+<div data-bind="css: classes()">
+	<div data-bind="css: classes('header')">
+		<heading-title params="name: ko.i18n('search.headingTitle', 'Search'), icon: 'search', theme: 'dark'"></heading-title>
+	</div>
+	<div data-bind="css: classes('content')">
+		<vocabulary-search params="query: query"></vocabulary-search>
+	</div>
+>>>>>>> Stashed changes
 </div>

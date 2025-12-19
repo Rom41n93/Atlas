@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 define(
   (require, factory) => {
     function routes(appModel) {
@@ -16,4 +17,21 @@ define(
 
     return routes;
   }
+=======
+define(
+  (require, factory) => {
+    const { Route } = require('pages/Route');
+    function routes(router) {
+      return {
+        '/feedback': new Route(() => {
+          require(['feedback'], function () {
+            router.setCurrentView('feedback');
+          });
+        }),
+      };
+    }
+
+    return routes;
+  }
+>>>>>>> Stashed changes
 );
