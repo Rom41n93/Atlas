@@ -1,5 +1,7 @@
-### Expected behavior
+# Issue Report
 
-### Actual behavior
+## Expected behavior
 
-### Steps to reproduce behavior
+## Actual behavior
+
+## Steps to reproduce behavior
